@@ -1,0 +1,19 @@
+.px{
+    font-size: 100px;
+}
+.percent{
+    width: 50px;
+    background-color: pink;
+}
+.parent{
+    font-size: 40px;
+}
+.child{
+    font-size: 2em;
+}
+.parent2{
+    font-size: 40px;
+}
+.child2{
+    font-size: 4rem;
+}
